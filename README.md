@@ -1,4 +1,4 @@
-# Seoul Pot & Grill
+# Seoul-Full Pot & Grill
 
 A made-up hotpot & kbbq restaurant website showcasing full-stack implementation. 
 The goal of this project is to create a modern restaurant experience where customers can browse the menu, order takeout, make reservations, and earn rewards using their phone number.
