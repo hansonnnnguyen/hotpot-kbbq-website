@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Seoul-Full</title>
+        <link 
+            rel="stylesheet" 
+            href=" {{ url_for('static', filename='css/style.css') }}"
+        >
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar">
+                <a href="/" class="logo">SEOUL-FULL</a>
+                <div class="nav-links">
+                    <a href="">HOME</a>
+                    <a href="{{ url_for('menu') }}">MENU</a>
+                    <a href="">ORDER ONLINE</a>
+                    <a href="">RESERVATIONS</a>
+                    <a href="">REWARDS</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <p class="hero-label">KOREAN BBQ + HOTPOT</p>
+                    <h1>Grill, Dip, <br>Share.</h1>
+                    <p class="hero-description">
+                        Sizzling Kbbq, flavorful hotpot, and unforgettable meals made for sharing.</p>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary">
+                            Order Online
+                        </a>
+
+                        <a href="#" class="btn btn-secondary">
+                            Reserve a Table
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="experience-section">
+                <div class="section-heading">
+                    <p>CHOOSE YOUR EXPERIENCE</p>
+                    <h2>Something for everyone.</h2>
+                </div>
+
+                <div class="experience-grid">
+
+                    <div class="experience-card">
+                        <span class="card-icon"></span>
+                        <h3>Korean BBQ</h3>
+                        <p>Marinated meats and fresh cuts cooked right at your table.</p>
+                        <a href="#">Explore BBQ →</a>
+                    </div>
+                    
+                    <div class="experience-card">
+                        <span class="card-icon"></span>
+                        <h3>Hot Pot</h3>
+                        <p>Choose your broth, ingredients, and sauces to create the perfect soup.</p>
+                        <a href="#">Explore Hot Pot →</a>
+                    </div>
+
+                    <div class="experience-card">
+                        <span class="card-icon"></span>
+                        <h3>Rewards</h3>
+                        <p>Enter your phone number and earn rewards every time you dine with us or order takeout!</p>
+                        <a href="#">View Rewards</a>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+        <footer>
+            <h1>Seoul-Full</h1>
+            <p>KBBQ + HOTPOT</p>
+            <p class="copyright">@ 2026 Seoul-full Pot&Grill</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>MENU | SEOUL-FULL Pot & Grill</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+
+    <body>
+        
+        <header class="menu-header">
+            <nav class="navbar">
+                <a href="{{ url_for('home') }}" class="logo"> SEOUL-FULL Pot & Grill</a>
+                <div class="nav-links">
+                    <a href="{{ url_for('home') }}">HOME</a>
+                    <a href="{{ url_for('menu') }}">MENU</a>
+                    <a href="#">ORDER ONLINE</a>
+                    <a href="#">RESERVATIONS</a>
+                    <a href="#">REWARDS</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="menu-page">
+            <section class="menu-hero">
+                <p>OUR MENU</p>
+                <h1>Pick your favorites.</h1>
+                <span>Korean BBQ, hotpot, appetizers, and more.</span>
+            </section>
+
+            <section class="menu-section">
+                <div class="menu-category">
+                    <p>Korean BBQ</p>
+                    <h2>From the Grill</h2>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$18.99</span>
+                    </div>
+                
+                    <h3>Beef Bulgogi</h3>
+                    <p>Thinly sliced beef marinated in our sweet and savory house sauce!</p>
+
+                    <button class="add-button">
+                        Add to Order
+                    </button>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$19.99</span>
+                    </div>
+                
+                    <h3>Spicy Pork Bulgogi</h3>
+                    <p>Tender pork marinated with gochujang, garlic, and Korean spices.</p>
+                    <button class="add-button">Add to Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$23.99</span>
+                    </div>
+                
+                    <h3>LA Galbi</h3>
+                    <p>Korean-style beef short ribs marinated in our signature soy glaze.</p>
+                    <button class="add-button">Add to Order</button>
+                </div>
+            </section>
+
+            <section class="menu-section">
+
+                <div class="menu-category">
+                    <p>HOT POT</p>
+                    <h2>Build your pot!</h2>
+                </div>
+
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <div class="menu-card-top">
+                            <span class="menu"></span>
+                            <span class="menu-price">$24.99</span>
+                        </div>
+                        <h3>Classic Beef Hot Pot</h3>
+                        <p>Beef, vegetables, noodles, mushrooms, and choice of broth.</p>
+                        <button class="add-button">Add to Order</button>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-card-top">
+                            <span class="menu"></span>
+                            <span class="menu-price">$25.99</span>
+                        </div>
+                        <h3>Spicy Szechuan Hot Pot</h3>
+                        <p>Bold spicy broth with sliced beef, tofu, vegetables, and noodles</p>
+                        <button class="add-button">Add to Order</button>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-card-top">
+                            <span class="menu"></span>
+                            <span class="menu-price">$22.99</span>
+                        </div>
+                        <h3>Mushroom Hot Pot</h3>
+                        <p>Mushroom broth with tofu, vegetables, noodles, and mixed mushrooms.</p>
+                        <button class="add-button">Add to Order</button>
+                    </div>
+                </div>
+            </section>
+            <section class="menu-section">
+
+                <div class="menu-category">
+                    <p>STARTERS</p>
+                    <h2>SHAREABLES</h2>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$7.99</span>
+                    </div>
+
+                    <h3>Mandu</h3>
+                    <p>Crispy Korean dumplings served with house dipping sauce.</p>
+                    <button class="add-button">Add to Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$11.99</span>
+                    </div>
+
+                    <h3>Korean Fried Chicken</h3>
+                    <p>Crispy chicken tossed in sweet-spicy Korean glaze.</p>
+                    <button class="add-button">Add to Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-top">
+                        <span class="menu"></span>
+                        <span class="menu-price">$9.99</span>
+                    </div>
+
+                    <h3>Kimchi Fried Rice</h3>
+                    <p>Fried rice with kimchi, scallions, sesame, and fried egg.</p>
+                    <button class="add-button">Add to Order</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <h3>SEOUL-FULL POT & GRILL</h3>
+            <p>KBBQ + HOTPOT</p>
+        </footer>
+        
+    </body>
+</html>
